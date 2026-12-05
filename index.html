@@ -351,12 +351,21 @@ header{background:rgba(255,255,255,.82)!important;backdrop-filter:blur(18px)!imp
   ]
 }
 </script>
-<style id="mobile-navigation-fix">.nav{position:relative}.mobile-nav{display:none;position:absolute;top:calc(100% + 8px);right:12px;left:12px;z-index:200;background:#fff;border:1px solid #e4e7ec;border-radius:16px;padding:10px;box-shadow:0 14px 35px rgba(16,24,40,.16);grid-template-columns:1fr 1fr;gap:6px}.mobile-nav.open{display:grid}.mobile-nav a{display:block;padding:11px 10px;border-radius:10px;color:#344054;font-weight:700;text-decoration:none}.mobile-nav a:hover,.mobile-nav a:focus{background:#eef4ff;color:#1769e0}.menu{border-radius:10px;padding:7px 11px!important;color:#1769e0}@media(min-width:901px){.mobile-nav{display:none!important}}@media(max-width:420px){.mobile-nav{grid-template-columns:1fr}}</style></head>
+<style id="mobile-navigation-fix">.nav{position:relative}.mobile-nav{display:none;position:absolute;top:calc(100% + 8px);right:12px;left:12px;z-index:200;background:#fff;border:1px solid #e4e7ec;border-radius:16px;padding:10px;box-shadow:0 14px 35px rgba(16,24,40,.16);grid-template-columns:1fr 1fr;gap:6px}.mobile-nav.open{display:grid}.mobile-nav a{display:block;padding:11px 10px;border-radius:10px;color:#344054;font-weight:700;text-decoration:none}.mobile-nav a:hover,.mobile-nav a:focus{background:#eef4ff;color:#1769e0}.menu{border-radius:10px;padding:7px 11px!important;color:#1769e0}@media(min-width:901px){.mobile-nav{display:none!important}}@media(max-width:420px){.mobile-nav{grid-template-columns:1fr}}</style><style id="scooltools-lcp-image-optimization">
+/* Promote the hero visual to a prioritized image request and avoid eager duplicate card backgrounds. */
+.hero{background:linear-gradient(90deg,rgba(10,12,35,.96) 0%,rgba(32,23,82,.83) 42%,rgba(58,39,130,.46) 72%,rgba(0,0,0,.12) 100%)!important;position:relative!important;isolation:isolate}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:0;pointer-events:none}
+.hero:before{z-index:1}
+.hero-inner{position:relative;z-index:2}
+#categories .card:before,#games .card:before,#tools .card:before,#media .card:before,#ai .card:before,#entertainment .card:before,#productivity .card:before,#alltools .card:before{content:none!important;background-image:none!important}
+#categories .card .card-image,#games .card .card-image,#tools .card .card-image,#media .card .card-image,#ai .card .card-image,#entertainment .card .card-image,#productivity .card .card-image,#alltools .card .card-image{background-image:none!important}
+</style>
+</head>
 <body>
 <div class="top">🚀 <b>Scooltools</b> — منصة واحدة للأدوات الرقمية والمحتوى المفيد</div>
 <header><nav class="nav"><a class="logo" href="/">S<span>cool</span>tools</a><div class="navlinks"><a href="#tools">الأدوات</a><a href="#games">🧠 ألعاب العقل</a><a href="quran.html">📖 القرآن</a><a href="stories.html">📕 القصص</a><a href="#articles">المقالات</a><a href="#media">الصور والفيديو</a><a href="#productivity">الإنتاجية</a><a href="#ai">ذكاء اصطناعي</a><a href="learning.html">التعلم</a></div><input class="search" id="siteSearch" placeholder="🔎 ابحث في الموقع"><button class="menu" type="button" aria-label="فتح قائمة التنقل" aria-controls="mobileNav" aria-expanded="false" onclick="toggleMobileMenu()">☰</button><div class="mobile-nav" id="mobileNav"><a href="#tools" onclick="closeMobileMenu()">الأدوات</a><a href="#games" onclick="closeMobileMenu()">ألعاب العقل</a><a href="quran.html" onclick="closeMobileMenu()">القرآن الكريم</a><a href="stories.html" onclick="closeMobileMenu()">القصص</a><a href="#articles" onclick="closeMobileMenu()">المقالات</a><a href="#media" onclick="closeMobileMenu()">الصور والفيديو</a><a href="#productivity" onclick="closeMobileMenu()">الإنتاجية</a><a href="#ai" onclick="closeMobileMenu()">الذكاء الاصطناعي</a><a href="learning.html" onclick="closeMobileMenu()">التعلم والاختبارات</a><a href="about.html" onclick="closeMobileMenu()">من نحن</a><a href="contact.html" onclick="closeMobileMenu()">تواصل معنا</a></div></nav></header>
 
-<section class="hero"><div class="hero-inner">
+<section class="hero"><img class="hero-bg" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=50" alt="" aria-hidden="true" fetchpriority="high"><div class="hero-inner">
 <h1>كل ما تحتاجه، في مكان واحد.</h1>
 <p>Scooltools منصة عربية متنوعة تجمع الأدوات الرقمية، ألعاب العقل، التعلم، المقالات، القصص، القرآن الكريم، الذكاء الاصطناعي والصور والفيديو في مكان واحد.</p>
 <div class="hero-search"><input id="heroSearch" placeholder="ابحث عن أداة مثل: ضغط صورة، PDF، QR..."><button onclick="searchSite()">بحث</button></div>
